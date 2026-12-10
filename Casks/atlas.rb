@@ -1,6 +1,6 @@
 cask "atlas" do
-  version "0.1.3"
-  sha256 "c90356f9afa5f50ec8f49cc812aa6f7ee8d0acc8e752f47683cbc57afe0735f3"
+  version "0.1.4"
+  sha256 "1cfd22b77a79f70af7c28aff3d01380afe0090b34869fa50ced23f0ba173148c"
 
   url "https://github.com/InsaneArts/atlas/releases/download/v#{version}/Atlas-#{version}-macos.zip"
   name "Atlas"
